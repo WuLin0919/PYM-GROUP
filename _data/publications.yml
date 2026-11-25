@@ -1,3 +1,17 @@
+- number: 8
+  authors:
+    - name: "Ma H."
+    - name: "Cui Z."
+    - name: "Pei Y."
+      corresponding: true
+  date: 2026-11-20
+  date_display: "Nov 20"
+  title: "Higher-order statistical characterization of stress heterogeneity induced by random pores"
+  journal: "Applied Mathematical Modelling"
+  volume: "165"
+  pages: "117456"
+  doi: "10.1016/j.apm.2026.117456"
+  corresponding: true
 - number: 7
   authors:
     - name: "Zhao X."
