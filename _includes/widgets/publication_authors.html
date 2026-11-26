@@ -7,7 +7,6 @@
         {%- else -%}{{ ", " }}{%- endif -%}
     {%- endunless -%}
     {{- author.name | escape -}}
-    {%- if author.equal_contribution -%}<sup title="Equal contribution">*</sup>{%- endif -%}
     {%- if author.corresponding -%}<sup title="Corresponding author">†</sup>{%- endif -%}
 {%- endfor -%}
 {%- if author_count > 10 -%}{{ ", et al." }}{%- endif -%}

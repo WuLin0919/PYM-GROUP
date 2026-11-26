@@ -15,6 +15,6 @@
   first_author: true
   corresponding: true
 
-# Add equal_contribution: true to an author only when explicitly verified.
+# Mark verified corresponding authors with corresponding: true; equal-contribution symbols are not displayed.
 # Keep all authors in source order; the page displays at most 10, then et al.
 
